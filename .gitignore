@@ -1,0 +1,14 @@
+﻿# Maven build output
+/target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Default ignored files
+/shelf/
+/workspace.xml
+/httpRequests/
+/queries/
+/dataSources/
+/dataSources.local.xml

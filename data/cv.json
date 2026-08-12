@@ -1,0 +1,65 @@
+{
+  "datosPersonales" : {
+    "nombre" : "Anais Daniela Trejo Portillo",
+    "email" : "dylanmeama@gmail.com",
+    "telefono" : "6121234567",
+    "universidad" : "UTCH BIS",
+    "carrera" : "Tecnologias de la Informacion"
+  },
+  "cuatrimestres" : [ {
+    "numero" : 1,
+    "habilidadesTecnicas" : [ "Conexión de dispositivos físicos como routers y switches", "Lenguaje de programación C#" ],
+    "habilidadesBlandas" : [ ],
+    "proyectos" : [ ],
+    "logros" : [ "Redes: conexión de equipos físicos (routers y switches)", "Iniciando en programación con C#" ]
+  }, {
+    "numero" : 2,
+    "habilidadesTecnicas" : [ "Configuración de direcciones IP", "Detección y diagnóstico de fallas de red" ],
+    "habilidadesBlandas" : [ ],
+    "proyectos" : [ ],
+    "logros" : [ "Asignación de direcciones IP en una red", "Diagnóstico de fallas, por ejemplo por qué falla el internet o por qué una computadora no se comunica con otra" ]
+  }, {
+    "numero" : 3,
+    "habilidadesTecnicas" : [ "Visual Studio con C# y Windows Forms", "Bases de datos SQL", "Linux", "Figma" ],
+    "habilidadesBlandas" : [ ],
+    "proyectos" : [ {
+      "nombre" : "Maar ",
+      "tecnologia" : "C# / Visual Studio / SQL",
+      "descripcion" : "Proyecto integrador desarrollado en Visual Studio con C# y Forms, con base de datos en SQL"
+    } ],
+    "logros" : [ "Desarrollo de la 'integradora', un proyecto llamado Laplace (antes Maar)", "Uso de bases de datos SQL", "Aprendizaje de Linux", "Uso de Figma para diseño" ]
+  }, {
+    "numero" : 4,
+    "habilidadesTecnicas" : [ "React", "Expo (React Native)" ],
+    "habilidadesBlandas" : [ ],
+    "proyectos" : [ {
+      "nombre" : "Calculadora",
+      "tecnologia" : "React",
+      "descripcion" : "Proyecto de una calculadora hecho en React"
+    }, {
+      "nombre" : "App de chats",
+      "tecnologia" : "Expo",
+      "descripcion" : "Aplicación de mensajería hecha con Expo"
+    } ],
+    "logros" : [ "Desarrollo de un proyecto de calculadora en React", "Desarrollo de una app de chats en Expo" ]
+  }, {
+    "numero" : 5,
+    "habilidadesTecnicas" : [ "Bases de datos en PostgreSQL" ],
+    "habilidadesBlandas" : [ ],
+    "proyectos" : [ {
+      "nombre" : "Laplace",
+      "tecnologia" : "Expo, firebase",
+      "descripcion" : "Un sistema de inventario para restaurantes"
+    } ],
+    "logros" : [ "Aprendizaje de diseño y creación de bases de datos en PostgreSQL" ]
+  } ],
+  "habilidades" : [ ],
+  "experienciaLaboral" : [ {
+    "id" : 1,
+    "empresa" : "Salsas machas",
+    "puesto" : "dueña",
+    "fechaInicio" : "marzo 2026",
+    "fechaFin" : "no aplica",
+    "descripcion" : "Hago salsas machas desde guisar chiles, las semillasw y embotellarlas"
+  } ]
+}
